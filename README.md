@@ -24,7 +24,7 @@ Built with [JQuranTree](http://jqurantree.org/) and the [Quranic Arabic Corpus](
 ## Project Structure
 
 ```
-quran-app/
+quran-explorer/
 ├── src/
 │   └── QuranServer.java      # Java HTTP server + all API logic
 ├── web/
@@ -50,12 +50,13 @@ The JQuranTree JAR is expected one directory up at `../jqurantree-1.0.0-bin/jqur
 
 **1. Get the corpus file**
 
-Download `quranic-corpus-morphology-0.4.txt` from [corpus.quran.com/download](http://corpus.quran.com/download) and place it in the `quran-app/` folder as `corpus.txt`, or one level up as `../quranic-corpus-morphology-0.4.txt`.
+Download `quranic-corpus-morphology-0.4.txt` from [corpus.quran.com/download](http://corpus.quran.com/download) and place it in the `quran-explorer/` folder as `corpus.txt`, or one level up as `../quranic-corpus-morphology-0.4.txt`.
 
 **2. Run the server**
 
 ```bash
-cd quran-app
+git clone https://github.com/al-rayis/quran-explorer.git
+cd quran-explorer
 bash run.sh
 ```
 
@@ -118,5 +119,5 @@ http://localhost:9090
 
 ## License
 
-This project is released under the MIT License.
+This project is released under the [MIT License](LICENSE).
 The Quranic Arabic Corpus data is licensed under the GNU GPL v3 — see [corpus.quran.com](http://corpus.quran.com) for terms.
